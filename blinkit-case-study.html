@@ -1,39 +1,49 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Blinkit Case Study</title>
+
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blinkit Sales Analysis - Delhi | Rishav Kumar</title>
 <style>
-body { background: #F5F0E8; font-family: Georgia, serif; padding: 40px; color: #1a1a1a; }
-h1 { color: #2E6B4F; }
-a { color: #2E6B4F; font-weight: bold; }
-</style>
-</head>
-<body>
+body{margin:0;background:#f6f6ee;color:#222a1e;font:1rem/1.65 system-ui,sans-serif}
+.wrap{width:min(800px,calc(100% - 2rem));margin:0 auto;padding:2rem 0 3rem}
+a{color:#31552c}.top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #cdd4c3;padding-bottom:1rem}.top a{text-decoration:none;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:.8rem 0}
+h2{font-family:Georgia,serif;font-size:1.6rem;margin-top:2.5rem;border-bottom:2px solid #31552c;padding-bottom:.3rem}
+.card{background:#eef1e8;border:1px solid #cdd4c3;padding:1.2rem 1.4rem;border-radius:.5rem;margin-top:1rem}
+.tag{display:inline-block;background:#dae4d1;padding:.2rem .7rem;border-radius:1rem;font-size:.85rem;margin-right:.4rem}
+.btn{display:inline-block;background:#31552c;color:#fff!important;padding:.6rem 1rem;border-radius:.3rem;text-decoration:none;font-weight:650;margin-top:1rem}
+.chart{display:flex;align-items:flex-end;gap:.7rem;height:180px;border-bottom:2px solid #333;padding:0 .5rem;margin-top:1rem}
+.bar{flex:1;background:#31552c;color:#fff;text-align:center;font-size:.75rem;border-radius:4px 4px 0 0;display:flex;align-items:flex-start;justify-content:center;padding-top:6px}
+.bar.light{background:#9db493}.labels{display:flex;gap:.7rem;padding:.5rem .5rem 0;font-size:.75rem;color:#505b49;text-align:center}.labels span{flex:1}
+</style></head>
+<body><div class="wrap">
+<div class="top"><a href="./">← Rishav Kumar</a><a href="https://github.com/Rishav-97/Blinkit-Delhi-Analysis">View Code →</a></div>
+<p style="color:#31552c;text-transform:uppercase;letter-spacing:.14em;font-weight:750;font-size:.85rem;margin-top:1.5rem">Case Study · Blinkit · Delhi</p>
+<h1>Blinkit Sales Analysis - Delhi<br>When do people order most?</h1>
+<p><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Business Insight</span></p>
+<p>Blinkit ko samajh nahi aa raha tha Delhi me delivery partner kab badhaye aur kaunsa stock zyada rakhe. Maine Delhi ke orders ka data clean karke peak time aur top categories nikale.</p>
 
-<a href="index.html">← Back to Portfolio</a>
+<h2>What I Did</h2>
+<div class="card"><ul><li>Raw CSV clean kiya - duplicates aur missing values hataye</li><li>Python Pandas se hour-wise aur day-wise sales nikala</li><li>SQL se category-wise revenue nikala</li><li>Excel me final summary banaya</li></ul></div>
 
-<h1>Blinkit Sales Analysis - Delhi</h1>
-<p><b>Role:</b> Data Analyst | <b>Tools:</b> Python, SQL, Excel</p>
-
-<h2>Problem</h2>
-<p>Blinkit wanted to understand when sales peak and which categories drive revenue in Delhi.</p>
+<h2>Chart - Orders by Time of Day</h2>
+<div class="card"><p style="margin:0;color:#505b49;font-size:.9rem">Sabse unchi bar = Sabse zyada order. Raat me peak saaf dikh raha hai.</p>
+<div class="chart">
+<div class="bar light" style="height:35%">Morning<br>6-10 AM</div>
+<div class="bar light" style="height:50%">Afternoon<br>12-4 PM</div>
+<div class="bar light" style="height:65%">Evening<br>6-10 PM</div>
+<div class="bar" style="height:100%">Late Night<br>10 PM-2 AM ★ PEAK</div>
+</div>
+<div class="labels"><span>Morning</span><span>Afternoon</span><span>Evening</span><span>Late Night</span></div>
+</div>
 
 <h2>Key Findings</h2>
-<ul>
-<li>Peak sales window: 10 PM - 2 AM</li>
-<li>Top Categories: Fruits & Vegetables, Dairy & Breakfast</li>
-<li>Weekend sales are higher than weekdays</li>
-</ul>
+<div class="card"><ul><li><b>Peak Window:</b> 10 PM - 2 AM me sabse zyada orders</li><li><b>Weekend High:</b> Saturday-Sunday pe sales weekdays se zyada</li><li><b>Top Categories:</b> Fruits & Vegetables aur Dairy sabse upar</li><li><b>Busy Areas:</b> South Delhi me order density zyada</li></ul></div>
 
-<h2>Recommendations</h2>
-<ul>
-<li>Increase delivery partners between 10 PM - 2 AM</li>
-<li>Keep higher stock of Fruits & Vegetables on weekends</li>
-<li>Launch late-night combos to increase order value</li>
-</ul>
+<h2>Recommendations for Blinkit</h2>
+<div class="card"><ol><li>Late-night shift (10 PM - 2 AM) me zyada delivery partners rakho</li><li>Weekend pe Fruits & Vegetables ka stock pehle se badhao</li><li>South Delhi me ek extra micro-warehouse socho</li></ol></div>
 
-<br>
-<a href="https://github.com/Rishav-97/Blinkit-Delhi-Analysis">View Code on GitHub →</a>
-
-</body>
-</html>
+<h2>What I Learned</h2>
+<p>Data cleaning me hi sabse zyada time gaya, par wahi se sahi insight mila. Business ke liye sirf graph nahi, uska matlab batana zyada important hai.</p>
+<a class="btn" href="https://github.com/Rishav-97/Blinkit-Delhi-Analysis">View Full Code on GitHub →</a>
+<a class="btn" style="background:#fff;color:#31552c!important;border:1px solid #31552c;margin-left:.5rem" href="./">Back to Portfolio</a>
+</div></body></html>
