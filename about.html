@@ -6,12 +6,100 @@
   <meta name="description" content="Rishav Kumar’s background in agriculture, digital transformation and business intelligence.">
   <meta name="theme-color" content="#f6f6ee">
   <title>About | Rishav Kumar</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <style>
+:root {
+  color-scheme: light;
+  --paper: #f6f6ee;
+  --ink: #222a1e;
+  --muted: #505b49;
+  --green: #31552c;
+  --line: #cdd4c3;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: .24em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #82641b; outline-offset: 4px; }
+.skip { position: absolute; top: .6rem; left: .6rem; transform: translateY(-170%); background: white; padding: .5rem 1rem; z-index: 2; }
+.skip:focus { transform: none; }
+.wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+.top, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.top { min-height: 78px; border-bottom: 1px solid var(--line); }
+.brand, nav a { text-decoration: none; font-weight: 650; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; white-space: nowrap; }
+.mark { display: grid; place-items: center; width: 37px; height: 37px; background: var(--green); color: white; font-size: .85rem; border-radius: 50%; }
+nav { display: flex; flex-wrap: wrap; gap: clamp(.75rem, 3vw, 2rem); font-size: .92rem; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; }
+.hero, .about-intro { display: grid; grid-template-columns: 1.06fr 1fr; gap: clamp(1.5rem, 5vw, 4.5rem); align-items: center; padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(2.25rem, 6vw, 4.75rem); }
+.eyebrow { color: var(--green); text-transform: uppercase; letter-spacing: .14em; font-weight: 750; font-size: .88rem; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.05; letter-spacing: -.045em; margin: 0; }
+h1 { font-size: clamp(3rem, 6.9vw, 6.3rem); }
+h1 em { color: var(--green); font-weight: inherit; }
+h2 { font-size: clamp(2.15rem, 4vw, 3.5rem); }
+h3 { margin: 0; line-height: 1.35; }
+.hero-copy > p:not(.eyebrow), .about-intro p:not(.eyebrow) { color: var(--muted); max-width: 55ch; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+.button { display: inline-block; padding: .64rem 1rem; border: 1px solid #899682; border-radius: .3rem; font-weight: 650; text-decoration: none; }
+.button:hover { background: #e4ebdd; }
+.primary { color: white; background: var(--green); border-color: var(--green); }
+.primary:hover { background: #233f21; }
+.hero-image { margin: 0; background: #415943; min-width: 0; }
+.hero-image img { width: 100%; display: block; object-fit: cover; height: auto; aspect-ratio: 1.14; }
+.metrics { padding: 1.25rem 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); background: #e7ecdf; }
+.metrics div { display: flex; flex-direction: column-reverse; align-items: center; justify-content: center; text-align: center; padding: .5rem .85rem; }
+.metrics div + div { border-left: 1px solid #bec9b7; }
+.metrics dd { margin: 0; line-height: 1.1; color: var(--green); font: clamp(1.65rem, 5vw, 3rem)/1.2 Georgia, serif; }
+.metrics dt, .meta { color: var(--muted); font-size: .91rem; }
+.work { padding-block: clamp(2rem, 5vw, 4rem); border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+.work-list { display: grid; gap: .85rem; margin-top: 1.25rem; }
+.empty, .entry, .toolkit { margin: 0; padding: clamp(1rem, 3vw, 1.75rem); background: #eef1e8; border: 1px solid var(--line); }
+.empty { color: var(--muted); }
+.entry p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.entry summary { font-weight: 700; cursor: pointer; }
+.attachments, .tags { display: flex; flex-wrap: wrap; gap: .5rem 1rem; padding: 0; list-style: none; }
+.attachments { margin-bottom: 0; }
+.attachments a { color: var(--green); font-weight: 650; }
+.tags li { background: #dae4d1; padding: .2rem .7rem; border-radius: 1rem; }
+.about-intro { grid-template-columns: 1.55fr 1fr; }
+.about-intro .button { margin-top: .5rem; }
+.toolkit h2 { font-size: 2rem; }
+.history article { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: .5rem 2rem; border-top: 1px solid var(--line); padding-top: 1.2rem; margin-top: 1.2rem; }
+.history p { margin: .3rem 0 0; }
+.footer { padding-block: 1.7rem; color: var(--muted); font-size: .9rem; }
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 2rem); }
+  .top { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: .85rem; gap: .55rem; }
+  .hero, .about-intro, .history article { grid-template-columns: 1fr; }
+  .hero-image img { aspect-ratio: 1.4; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.portrait {
+  position: relative;
+  display: block;
+  flex: none;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--green);
+}
+.portrait img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 129%;
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -49.5%);
+}
+.portrait-small { width: 37px; }
+.portrait-large { width: min(100%, 180px); margin-bottom: 1.35rem; }
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap top">
-    <a class="brand" href="./"><span class="portrait portrait-small" aria-hidden="true"><img src="assets/profile.png" alt="" width="1080" height="1052"></span> Rishav Kumar</a>
+    <a class="brand" href="./"><span class="portrait portrait-small" aria-hidden="true"><img src="assets/profile.png" alt="" width="37" height="37"></span> Rishav Kumar</a>
     <nav aria-label="Main navigation">
       <a href="about.html" aria-current="page">About</a><a href="index.html#projects">Projects</a><a href="index.html#case-studies">Case Studies</a>
     </nav>
@@ -27,7 +115,7 @@
       </div>
       <aside class="toolkit" aria-labelledby="tools-title">
         <div class="portrait portrait-large">
-          <img src="assets/profile.png" alt="Portrait of Rishav Kumar" width="1080" height="1052">
+          <img src="assets/profile.png" alt="Portrait of Rishav Kumar" width="180" height="180">
         </div>
         <h2 id="tools-title">Tools I use</h2>
         <ul class="tags"><li>SQL</li><li>Power BI</li><li>Python</li><li>Advanced Excel</li></ul>
