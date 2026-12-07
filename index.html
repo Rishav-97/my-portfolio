@@ -73,7 +73,6 @@ h3 { margin: 0; line-height: 1.35; }
   .hero-image img { aspect-ratio: 1.4; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-
 .portrait {
   position: relative;
   display: block;
@@ -95,8 +94,6 @@ h3 { margin: 0; line-height: 1.35; }
 .portrait-small { width: 37px; }
 .portrait-large { width: min(100%, 180px); margin-bottom: 1.35rem; }
 </style>
-  <script defer src="portfolio-content.js"></script>
-  <script defer src="assets/portfolio.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -129,13 +126,23 @@ h3 { margin: 0; line-height: 1.35; }
     <section class="work" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
       <div class="work-list" data-list="projects">
-        <p class="empty">Projects will appear here as they’re published.</p>
+        <article class="entry">
+          <h3><a href="blinkit-case-study.html">Blinkit Sales Analysis - Delhi</a></h3>
+          <p>When do sales peak in Delhi and which categories drive revenue? Peak window 10 PM - 2 AM, top categories Fruits & Vegetables and Dairy.</p>
+          <ul class="tags"><li>Python</li><li>SQL</li><li>Excel</li></ul>
+          <ul class="attachments"><li><a href="blinkit-case-study.html">View Case Study →</a></li><li><a href="https://github.com/Rishav-97/Blinkit-Delhi-Analysis">View Code on GitHub →</a></li></ul>
+        </article>
       </div>
     </section>
     <section class="work" id="case-studies" aria-labelledby="case-studies-title">
       <h2 id="case-studies-title">Case Studies</h2>
       <div class="work-list" data-list="caseStudies">
-        <p class="empty">Case studies will appear here as they’re published.</p>
+        <article class="entry">
+          <h3><a href="blinkit-case-study.html">Blinkit Sales Analysis - Delhi</a></h3>
+          <p>Problem: Understand peak sales time and top categories. Findings: Peak 10 PM - 2 AM, weekends higher. Recommendation: Increase delivery partners in late-night window.</p>
+          <ul class="tags"><li>Python</li><li>SQL</li><li>Excel</li></ul>
+          <ul class="attachments"><li><a href="blinkit-case-study.html">View Case Study →</a></li></ul>
+        </article>
       </div>
     </section>
   </main>
