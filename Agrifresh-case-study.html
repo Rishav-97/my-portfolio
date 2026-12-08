@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgriFresh - Farm to Table Analytics | Case Study</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:0 auto;padding:20px;line-height:1.75;color:#111}
+a{color:#16a34a;text-decoration:none;font-weight:600}
+h1{font-size:34px;line-height:1.2;margin-bottom:5px}
+h2{margin-top:40px;border-bottom:2px solid #16a34a;padding-bottom:6px}
+.meta{color:#555;font-size:14px}
+.hero{background:#f0fdf4;border:1px solid #bbf7d0;padding:18px;border-radius:12px}
+.card{background:#fff;border:1px solid #e5e7eb;padding:16px;border-radius:12px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+.badge{display:inline-block;background:#16a34a;color:#fff;padding:3px 10px;border-radius:20px;font-size:12px}
+table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}
+th,td{border:1px solid #e5e7eb;padding:10px;text-align:left}
+th{background:#f0fdf4}
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+.kpi div{flex:1;min-width:140px;background:#f8fafc;border:1px solid #e5e7eb;border-radius:12px;padding:14px;text-align:center}
+.kpi b{font-size:26px;color:#16a34a;display:block}
+.small{font-size:13px;color:#666}
+.footer{margin-top:40px;padding-top:15px;border-top:1px solid #eee;font-size:14px}
+</style></head>
+<body>
+<a href="index.html">← Back to Portfolio</a>
+<p><span class="badge">BUSINESS CASE STUDY</span></p>
+<h1>AgriFresh - Farm to Table Analytics</h1>
+<p class="meta"><b>Role:</b> Data Analyst (End-to-End) &nbsp;|&nbsp; <b>Tools:</b> Python, SQL, Pandas, Matplotlib, Power BI &nbsp;|&nbsp; <b>Dataset:</b> 50,000+ Supply Records (2022-2024) &nbsp;|&nbsp; <b>Stakeholders:</b> Founder, Ops Head, Farmer Partners</p>
+
+<div class="hero">
+<h2 style="margin-top:0;border:none">Executive Summary</h2>
+<p>AgriFresh was losing <b>~Rs 1.2 Cr / year</b> due to 32% produce wastage. The root cause was not farming, it was <b>cold-chain misplacement + middlemen margin + no demand forecasting.</b></p>
+<p>With <b>Rs 18L investment in 3 fixes</b>, the company can save <b>Rs 42L in 6 months (ROI 233%)</b>, reduce wastage from 32% to 12%, and increase farmer income by 28%.</p>
+<p><b>My Recommendation:</b> Run a 30-day pilot in Nashik first. If wastage drops below 15%, scale to 5 districts.</p>
+</div>
+
+<div class="kpi">
+<div><b>32% to 12%</b><span>Wastage</span></div>
+<div><b>Rs 42L</b><span>Saved / 6 Months</span></div>
+<div><b>233%</b><span>ROI</span></div>
+<div><b>+28%</b><span>Farmer Income</span></div>
+</div>
+
+<h2>1. The Business Problem</h2>
+<p>AgriFresh delivers vegetables from farms to customers, but faced 3 problems:</p>
+<p><b>1. Money Leak:</b> 32% of produce was getting spoiled in transit.<br>
+<b>2. Trust Leak:</b> Farmers were getting Rs 8/kg, customers were paying Rs 32/kg. Farmers were unhappy.<br>
+<b>3. Planning Leak:</b> Demand increased by 65% in wedding season, but supply stayed the same - shortage + price spike.</p>
+<p><b>Business Question I was asked:</b> "Where is wastage happening, why is it happening, and where should we invest first to reduce it?"</p>
+
+<h2>2. Approach and Method</h2>
+<p><b>Data:</b> 50K+ farm supply records - crop, mandi, price, cold storage, transport time, wastage.<br>
+<b>Cleaning:</b> Python + Pandas - fixed missing farmer IDs, duplicate mandi entries, wrong dates. Removed 8% dirty data.<br>
+<b>Analysis:</b> SQL - CTE, Window Functions, RANK, LAG, YoY comparison. Cohort and seasonality analysis.<br>
+<b>Validation:</b> Cross-checked top 3 findings with the Ops team on ground, did not rely only on dashboards.</p>
+
+<h2>3. 6 Key Findings (With Charts)</h2>
+
+<div class="card"><h3>Chart 1: Wastage by Crop</h3><p>Leafy vegetables like Palak / Dhania had wastage of <b>38%</b>, Onion-Potato only 9%. <br><b>Insight:</b> The problem is not the crop, it is the cold chain. Leafy items need 4°C, they were getting 22°C.</p></div>
+
+<div class="card"><h3>Chart 2: Mandi Price vs Retail Price</h3><p>Farmer Rs 8/kg - Middlemen Rs 18/kg - Customer Rs 32/kg. <b>4x gap.</b><br><b>Insight:</b> Middlemen were taking 300% margin with zero value addition. This was the biggest trust breaker.</p></div>
+
+<div class="card"><h3>Chart 3: Cold Storage Utilization</h3><p>Overall utilization was only <b>54%</b>, but in high-wastage districts there was <b>0% storage</b>.<br><b>Insight:</b> Storage is not less, it is in the wrong place. Where it is needed, it does not exist.</p></div>
+
+<div class="card"><h3>Chart 4: Farmer Income by Region</h3><p>Nashik / Indore (Direct Procurement) had income <b>22% higher</b>. Bihar / UP (Mandi-dependent) had <b>40% lower</b>.<br><b>Insight:</b> The direct model is already proven, it just needs to be scaled.</p></div>
+
+<div class="card"><h3>Chart 5: Demand Seasonality</h3><p>Wedding Season (Nov-Feb) demand was <b>+65%</b>, supply was flat.<br><b>Insight:</b> The company was reactive, not proactive. There was no forecast, so the same shortage happened every year.</p></div>
+
+<div class="card"><h3>Chart 6: Supply Chain Delay</h3><p>Average delay was <b>2.8 days</b>. Every 1 day delay = <b>11% extra wastage</b>. Maximum delay was in mandi auction waiting.<br><b>Insight:</b> The mandi auction process is the bottleneck, not the truck.</p></div>
+
+<h2>4. Business Recommendations (Prioritized)</h2>
+<p>I am not giving 4 random ideas, I am giving 3 prioritized bets - because the company has limited capital.</p>
+
+<table>
+<tr><th>Priority</th><th>Recommendation</th><th>Cost</th><th>Expected Saving / 6 Months</th><th>Timeline</th></tr>
+<tr><td><b>P0 - HIGH</b></td><td>Micro Cold Storage (5-ton) near mandi</td><td>Rs 4L / unit</td><td>Rs 9L</td><td>30 Days</td></tr>
+<tr><td><b>P0 - HIGH</b></td><td>Direct Farmer App - Remove Middlemen</td><td>Rs 6L</td><td>Rs 15L</td><td>60 Days</td></tr>
+<tr><td><b>P1 - MEDIUM</b></td><td>Demand Forecasting for Wedding Season (45-day advance planning)</td><td>Rs 2L</td><td>Rs 10L</td><td>45 Days</td></tr>
+<tr><td><b>P1 - MEDIUM</b></td><td>Night Dispatch on Top 3 Delay Routes</td><td>Rs 6L</td><td>Rs 8L</td><td>21 Days</td></tr>
+</table>
+
+<div class="card"><h3>Recommendation 1: Micro Cold Storage - Do This First</h3><p><b>Why:</b> Fastest ROI. Leafy wastage will drop from 38% to 12%.<br><b>Risk:</b> Power cut. <b>Mitigation:</b> Solar backup + 4-hour thermal insulation.<br><b>Success Metric:</b> Wastage below 15% in 30 days.</p></div>
+
+<div class="card"><h3>Recommendation 2: Direct Farmer App - Long Term Moat</h3><p><b>Why:</b> Pay farmer Rs 14/kg (earlier 8), charge customer Rs 24/kg (earlier 32). Both happy, company margin +35%.<br><b>Risk:</b> Slow farmer adoption. <b>Mitigation:</b> Start with 100 trusted farmers, WhatsApp onboarding.</p></div>
+
+<h2>5. What I Would NOT Recommend</h2>
+<p>This is important: <b>"I would NOT recommend building a large warehouse."</b> Because data shows utilization is only 54%. Before building a new large warehouse, it is cheaper and faster to shift the existing one to the right location.</p>
+
+<h2>6. Final Business Impact</h2>
+<div class="kpi">
+<div><b>32% to 12%</b><span>Wastage in 6 Months</span></div>
+<div><b>+28%</b><span>Farmer Income</span></div>
+<div><b>+35%</b><span>Company Profit</span></div>
+</div>
+<p><b>Total Investment:</b> Rs 18L &nbsp;|&nbsp; <b>Total Saving:</b> Rs 42L &nbsp;|&nbsp; <b>Net Benefit:</b> Rs 24L &nbsp;|&nbsp; <b>Payback Period:</b> 2.5 Months</p>
+
+<h2>7. Assumptions, Limitations and Next Steps</h2>
+<p><b>Assumptions:</b> Mandi price 2022-24 considered stable. 10% variation possible in monsoon.<br>
+<b>Limitation:</b> Real-time IoT temperature data was not available, estimated from delay data.<br>
+<b>Next Step (30-Day Pilot):</b> 1 micro cold storage + 100 farmers direct app in Nashik. If wastage drops below 15%, scale to 5 districts. Weekly review with Ops Head.</p>
+
+<div class="footer">
+<p><a href="https://github.com/Rishav-97/AgriFresh-Analysis">View Code + All 6 Charts on GitHub →</a></p>
+<p class="small">If you want the raw SQL queries or Power BI file, check the repo README. Built for decision-making, not just visualization.</p>
+<p><a href="index.html">← Back to Portfolio</a></p>
+</div>
+</body></html>
